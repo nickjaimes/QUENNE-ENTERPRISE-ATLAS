@@ -1,5 +1,10 @@
 # Release history
 
+## GEN II — Branding update (2026-12-30)
+- Added persistent QUENNE Research Institute and Founder attribution in the application header, command map and footer.
+- Responsive, print-friendly watermarks; no changes to workspace data or coordination logic.
+- Site source: 2b705b4a2c5c1d254a4bb87d05f2ae5d9de97191.
+
 ## GEN II — 2026-12-30
 - Added deterministic task routing with human-confirmed assignments.
 - Added council missions, linked workflows, evidence, latest-review checks, and decision history.
