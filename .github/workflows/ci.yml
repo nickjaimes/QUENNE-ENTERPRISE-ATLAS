@@ -1,0 +1,24 @@
+name: Atlas GEN II CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coordination:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax checks
+        run: |
+          node --check dist/app.js
+          node --check dist/coordination.js
+          node --check dist/gen2.js
+      - name: Coordination tests
+        run: node --test tests/coordination.test.cjs
