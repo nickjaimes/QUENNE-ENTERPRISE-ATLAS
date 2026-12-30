@@ -4,13 +4,13 @@ Collaborative Enterprise AI Intelligence | QUENNE Research Institute
 
 **Founder & Chief Architect:** Nicolas E. Santiago
 
-Enterprise Atlas is a private, browser-based operations command center for interconnected business departments, workflow coordination, agent role planning, and human-reviewed council missions.
+Enterprise Atlas is a public, browser-based operations command center for interconnected business departments, workflow coordination, agent role planning, and human-reviewed council missions.
 
 ## Current release
 
 - GEN II (2026-12-30)
-- [Private deployed application](https://quenne-enterprise-atlas.lemonyhoop4.chatgpt.site)
-- Exact GEN II application source mirrored from Site source commit `cf99a4b5487cd56de2042e2bb6f32ea2cf2243a7`.
+- [Public web application](https://quenne-enterprise-atlas.lemonyhoop4.chatgpt.site)
+- Public edition includes security and privacy hardening.
 
 ## Capabilities
 
@@ -41,7 +41,8 @@ Node.js 20 or newer recommended.
 node --check dist/app.js
 node --check dist/coordination.js
 node --check dist/gen2.js
-node --test tests/coordination.test.cjs
+node --check dist/privacy.js
+node --test tests/*.test.cjs
 ```
 
 GitHub Actions is configured to run the same checks on push and pull request, subject to the account's Actions permissions. See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [release history](CHANGELOG.md).
@@ -55,10 +56,14 @@ GitHub Actions is configured to run the same checks on push and pull request, su
 - `dist/gen2.js`: routing and mission user interface
 - `tests/`: automated engine tests
 - `docs/`: technical and operational documentation
-- `.openai/hosting.json`: original private Site hosting manifest; no credentials or automatic deployment workflow
+- `LICENSE`, `NOTICE`: Apache 2.0 license and attribution; hosting-specific configuration intentionally excluded.
+
+## Privacy and security
+
+See [SECURITY.md](SECURITY.md) and the application's [privacy notice](dist/privacy.html). The app stores workspace data locally in the visitor's browser; never place credentials or sensitive personal records in it. Public access does not mean visitors share one workspace.
 
 ## Boundaries
 
 This is a local decision-support prototype. AI platform names are role definitions, not live integrations. Handoffs require manual transfer, and recorded human decisions are not authenticated digital signatures. Review exports before sharing. Browser-local storage is not encrypted application storage or a durable multi-user database. No production SLA or externally validated forecasts are claimed.
 
-Copyright © 2026 Nicolas E. Santiago / QUENNE Research Institute. Private project; no open-source license is granted by this repository.
+Copyright © 2026 QUENNE Research Institute. Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.

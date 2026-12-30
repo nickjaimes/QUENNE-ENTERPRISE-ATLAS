@@ -35,3 +35,7 @@ Packet includes mission identity, linked workflow details, evidence, recorded re
 ## Next engineering priorities
 
 Durable storage and authenticated identities; true role-based access; review provenance and stronger audit controls; integration adapters with secure server-held credentials; predictive operational analytics; browser end-to-end tests.
+
+## Public edition privacy controls
+
+A restrictive meta content security policy disallows outbound app connections and external scripts, while retaining required local styling. Backup imports are bounded to 5 MiB and validated for field types, statuses, department IDs and duplicate IDs. A public visitor's records are browser-local. A workspace on a shared browser profile is not a private account; do not enter sensitive data. The app does not provide encrypted storage or authenticated approvals.

@@ -1,12 +1,14 @@
 # Verification — GEN II
 
-Run `node --test tests/coordination.test.cjs`.
+Run `node --test tests/*.test.cjs`.
 
 Original automated engine tests:
 1. Same-department role ranks first; paused roles excluded.
 2. Missing evidence, reviews and incomplete tasks block approval.
 3. Latest adverse verdict blocks approval until a Ready review supersedes it; completion and closing record correct history; closed evidence mutation is blocked; valid handoff shape.
 4. Invalid transitions and missing operator identity are rejected.
+
+Additional privacy tests: GEN I migration, invalid record rejection, duplicate ID rejection, mission validation, and restrictive content policy checks.
 
 Run syntax checks on all JavaScript sources. These tests cover the deterministic engine, not full browser behavior. Visual and end-to-end browser tests remain unverified.
 

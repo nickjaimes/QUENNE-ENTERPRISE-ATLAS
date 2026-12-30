@@ -20,5 +20,6 @@ jobs:
           node --check dist/app.js
           node --check dist/coordination.js
           node --check dist/gen2.js
+          node --check dist/privacy.js
       - name: Coordination tests
-        run: node --test tests/coordination.test.cjs
+        run: node --test tests/*.test.cjs
